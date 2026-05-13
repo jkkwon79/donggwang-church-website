@@ -1,0 +1,218 @@
+.info-section {
+  background-color: #ffffff;
+  padding: 80px 20px;
+}
+
+.footer-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.map-qr-container {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.map-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px 18px;
+  background-color: #f8f8f8;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #0369a1;
+  font-weight: 700;
+  font-size: 13px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  border: 2px solid #0369a1;
+  flex: 1;
+  text-align: center;
+  min-width: 0;
+}
+
+.map-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(3, 105, 161, 0.15);
+  background-color: #0369a1;
+  color: white;
+}
+
+.map-button.naver {
+  border-color: #0369a1;
+}
+
+.map-button.naver:hover {
+  background-color: #0369a1;
+  color: white;
+}
+
+.map-button.google {
+  border-color: #0369a1;
+}
+
+.map-button.google:hover {
+  background-color: #0369a1;
+  color: white;
+}
+
+.map-button span:first-child {
+  font-size: 24px;
+}
+
+.qr-code {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+  background-color: #f8f8f8;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  flex: 1;
+  min-width: 0;
+}
+
+.qr-code img {
+  width: 100%;
+  max-width: 140px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.info-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.info-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #0369a1;
+  letter-spacing: 0.5px;
+}
+
+.info-text {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.6;
+}
+
+.info-text.phone {
+  font-size: 15px;
+  font-weight: 600;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .info-section {
+    padding: 50px 20px;
+  }
+
+  .footer-wrapper {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .map-qr-container {
+    flex-direction: row;
+    gap: 15px;
+  }
+
+  .map-button {
+    padding: 16px 12px;
+    font-size: 12px;
+  }
+
+  .map-button span:first-child {
+    font-size: 20px;
+  }
+
+  .qr-code {
+    padding: 10px;
+  }
+
+  .qr-code img {
+    max-width: 110px;
+  }
+
+  .info-wrapper {
+    gap: 16px;
+  }
+
+  .info-label {
+    font-size: 11px;
+  }
+
+  .info-text {
+    font-size: 12px;
+  }
+
+  .info-text.phone {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .info-section {
+    padding: 40px 15px;
+  }
+
+  .footer-wrapper {
+    gap: 20px;
+  }
+
+  .map-qr-container {
+    flex-direction: row;
+    gap: 10px;
+  }
+
+  .map-button {
+    padding: 14px 8px;
+    font-size: 11px;
+  }
+
+  .map-button span:first-child {
+    font-size: 18px;
+  }
+
+  .qr-code {
+    padding: 8px;
+  }
+
+  .qr-code img {
+    max-width: 80px;
+  }
+
+  .info-wrapper {
+    gap: 14px;
+  }
+
+  .info-label {
+    font-size: 10px;
+  }
+
+  .info-text {
+    font-size: 11px;
+  }
+
+  .info-text.phone {
+    font-size: 13px;
+  }
+}
